@@ -1,22 +1,4 @@
----
-pretty_name: CyberBioBench-100
-language:
-en
-license: cc-by-4.0
-task_categories:
-question-answering
-text-classification
-tags:
-cybersecurity
-incident-response
-secure-code-review
-cloud-security
-bioinformatics
-benchmark
-size_categories:
-n<1K
----
-CyberBioBench-100
+# CyberBioBench-100
 CyberBioBench-100 is a synthetic, evidence-grounded benchmark for evaluating
 defensive cybersecurity reasoning. It contains 100 tasks:
 91 general cybersecurity tasks across 13 domains
