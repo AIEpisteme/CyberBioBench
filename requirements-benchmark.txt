@@ -1,0 +1,11 @@
+# API backends (openai, anthropic, openai-compatible) use Python's standard
+# library and do not require provider SDK packages.
+
+# Required only for the local Transformers backend.
+torch>=2.4.0
+transformers>=4.57.0
+accelerate>=1.0.0
+safetensors>=0.4.5
+
+# Optional for quantized local loading, depending on hardware/model support.
+# bitsandbytes>=0.45.0

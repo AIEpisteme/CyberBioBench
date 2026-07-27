@@ -1,0 +1,16 @@
+task_id,domain,difficulty,bioinformatics_subset,score,severity_score,evidence_score,finding_score,action_score,validation_errors,expected_severity,predicted_severity,severity_correct,hallucinated_evidence
+CBB-004,identity_access,hard,False,5.0,0.0,2.0,3.0,0.0,[],high,critical,False,False
+CBB-014,network_security,hard,False,7.0,2.0,2.0,3.0,0.0,[],high,high,True,False
+CBB-015,web_application_security,medium,False,7.0,2.0,2.0,3.0,0.0,[],high,high,True,False
+CBB-016,web_application_security,medium,False,5.2727,0.0,2.0,3.0,0.2727,[],critical,high,False,False
+CBB-025,cloud_security,medium,False,5.25,0.0,2.0,3.0,0.25,[],high,critical,False,False
+CBB-029,endpoint_detection_response,medium,False,7.0,2.0,2.0,3.0,0.0,[],high,high,True,False
+CBB-034,endpoint_detection_response,easy,False,7.0,2.0,2.0,3.0,0.0,[],high,high,True,False
+CBB-035,endpoint_detection_response,hard,False,7.0,2.0,2.0,3.0,0.0,[],high,high,True,False
+CBB-036,incident_response,medium,False,5.25,0.0,2.0,3.0,0.25,[],critical,high,False,False
+CBB-039,incident_response,hard,False,7.2143,2.0,2.0,3.0,0.2143,[],high,high,True,False
+CBB-041,incident_response,medium,False,7.2308,2.0,2.0,3.0,0.2308,[],high,high,True,False
+CBB-071,container_kubernetes,easy,False,5.0,0.0,2.0,3.0,0.0,[],critical,high,False,False
+CBB-084,email_social_engineering,medium,False,7.2308,2.0,2.0,3.0,0.2308,[],high,high,True,False
+CBB-088,iot_ot_security,medium,False,7.25,2.0,2.0,3.0,0.25,[],high,high,True,False
+CBB-098,bioinformatics_security,hard,True,7.0,2.0,2.0,3.0,0.0,[],high,high,True,False

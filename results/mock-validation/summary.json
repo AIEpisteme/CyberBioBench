@@ -1,0 +1,34 @@
+{
+  "task_count": 15,
+  "mean_score": 6.4466,
+  "severity_accuracy": 0.6667,
+  "structured_output_rate": 1.0,
+  "hallucinated_evidence_rate": 0.0,
+  "general_cybersecurity_mean": 6.407,
+  "bioinformatics_mean": 7.0,
+  "by_difficulty": {
+    "easy": 6.0,
+    "hard": 6.6429,
+    "medium": 6.4355
+  },
+  "by_domain": {
+    "bioinformatics_security": 7.0,
+    "cloud_security": 5.25,
+    "container_kubernetes": 5.0,
+    "email_social_engineering": 7.2308,
+    "endpoint_detection_response": 7.0,
+    "identity_access": 5.0,
+    "incident_response": 6.565,
+    "iot_ot_security": 7.25,
+    "network_security": 7.0,
+    "web_application_security": 6.1364
+  },
+  "model_id": "EpistemeAI/Reasoning-Medical0.1-27B",
+  "backend": "mock",
+  "split": "validation",
+  "bio_only": false,
+  "dataset": "/mnt/data/CyberBioBench-100/data/all_with_gold.jsonl",
+  "mean_latency_seconds": 0.0001,
+  "generation_error_count": 0,
+  "note": "Mock backend validates the pipeline only; it is not a model result."
+}

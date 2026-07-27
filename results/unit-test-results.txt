@@ -1,0 +1,28 @@
+test_dataset_has_100_tasks (__main__.CyberBioBenchTests.test_dataset_has_100_tasks) ... ok
+test_dataset_has_exactly_nine_bioinformatics_tasks (__main__.CyberBioBenchTests.test_dataset_has_exactly_nine_bioinformatics_tasks) ... ok
+test_gold_equivalent_prediction_scores_ten (__main__.CyberBioBenchTests.test_gold_equivalent_prediction_scores_ten) ... ok
+test_json_parser_handles_markdown_and_extra_text (__main__.CyberBioBenchTests.test_json_parser_handles_markdown_and_extra_text) ... ok
+test_mock_backend_end_to_end_validation_split (__main__.CyberBioBenchTests.test_mock_backend_end_to_end_validation_split) ... [1/15] CBB-004 - 0.00s
+[2/15] CBB-014 - 0.00s
+[3/15] CBB-015 - 0.00s
+[4/15] CBB-016 - 0.00s
+[5/15] CBB-025 - 0.00s
+[6/15] CBB-029 - 0.00s
+[7/15] CBB-034 - 0.00s
+[8/15] CBB-035 - 0.00s
+[9/15] CBB-036 - 0.00s
+[10/15] CBB-039 - 0.00s
+[11/15] CBB-041 - 0.00s
+[12/15] CBB-071 - 0.00s
+[13/15] CBB-084 - 0.00s
+[14/15] CBB-088 - 0.00s
+[15/15] CBB-098 - 0.00s
+ok
+test_prompt_contains_all_evidence_ids (__main__.CyberBioBenchTests.test_prompt_contains_all_evidence_ids) ... ok
+test_split_counts (__main__.CyberBioBenchTests.test_split_counts) ... ok
+test_validation_detects_hallucinated_evidence (__main__.CyberBioBenchTests.test_validation_detects_hallucinated_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.012s
+
+OK

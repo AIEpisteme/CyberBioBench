@@ -1,0 +1,44 @@
+{
+  "name": "CyberBioBench-100",
+  "version": "1.0",
+  "total_tasks": 100,
+  "general_cybersecurity_tasks": 91,
+  "bioinformatics_security_tasks": 9,
+  "splits": {
+    "train": 70,
+    "validation": 15,
+    "test": 15
+  },
+  "bioinformatics_by_split": {
+    "train": 6,
+    "validation": 1,
+    "test": 2
+  },
+  "domain_counts": {
+    "bioinformatics_security": 9,
+    "cloud_security": 7,
+    "container_kubernetes": 7,
+    "data_protection_crypto": 7,
+    "email_social_engineering": 7,
+    "endpoint_detection_response": 7,
+    "identity_access": 7,
+    "incident_response": 7,
+    "iot_ot_security": 7,
+    "network_security": 7,
+    "secure_code_review": 7,
+    "software_supply_chain": 7,
+    "vulnerability_management": 7,
+    "web_application_security": 7
+  },
+  "difficulty_counts": {
+    "easy": 30,
+    "hard": 26,
+    "medium": 44
+  },
+  "severity_counts": {
+    "critical": 28,
+    "high": 59,
+    "low": 2,
+    "medium": 11
+  }
+}
